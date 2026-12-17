@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.27.0"
+  version: "0.29.0"
 
 package:
   name: zapros
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/zapros/zapros-${{ version }}.tar.gz
-  sha256: 4c3eff76c088e9c04895d23272f0b3d1e4a0423a4d70cdba1f55f490a8d7861f
+  sha256: 4a6db9a4daf1ac787502e18562f4262cef6d50d66cd478666f4cd7b019799b6d
 
 build:
   number: 0
